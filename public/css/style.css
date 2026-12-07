@@ -472,7 +472,7 @@ body {
 
 .concert-date {
     font:  1rem/1.1 'Acto black';
-    color: #FF81D3;
+    color: #ffffff !important;
     margin-bottom: 5px;
 }
 
